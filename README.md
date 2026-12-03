@@ -1,5 +1,5 @@
 # EX No.5.2.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
-## DATE:
+## DATE:29/11/2026
 
 ## AIM: 
 To create orthographic view of given 3D model
@@ -14,7 +14,7 @@ To create orthographic view of given 3D model
 *  open a new file and select the sketch
 *  select the top view
 
-*  ![Uploading Screenshot 2026-11-30 131202.png…]()
+*  <img width="977" height="417" alt="Screenshot 2026-11-30 131202" src="https://github.com/user-attachments/assets/b961f6ec-eb17-4177-87fe-9097bcdf94b8" />
 
 *  draw the rectangle of 30cm and draw a another rectangle of 26cm ,then take dimension.
 *  select the front view
