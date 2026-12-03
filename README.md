@@ -11,31 +11,36 @@ To create orthographic view of given 3D model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
+*  open a new file and select the sketch
+*  select the top view
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
+*  ![Uploading Screenshot 2026-11-30 131202.png…]()
 
-### STEP-2:
-Select sketch option and choose create sketch
+*  draw the rectangle of 30cm and draw a another rectangle of 26cm ,then take dimension.
+*  select the front view
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
+*  <img width="720" height="472" alt="Screenshot 2026-11-30 010220" src="https://github.com/user-attachments/assets/7a100034-7d61-4fa1-8875-33a16dd8bf30" />
 
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
+*  draw the vertical line with a height of 26cm
+*  maintain overall height of 30cm
+*  create the four legs at the corners of the square frame
+*  And then Extrude it.
 
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+  <img width="1081" height="811" alt="Screenshot 2026-11-30 143744" src="https://github.com/user-attachments/assets/1ab0d31a-1a94-4e11-ae7b-13291fd9cadf" />
+
+<img width="992" height="797" alt="Screenshot 2026-11-30 143728" src="https://github.com/user-attachments/assets/bebbd116-4b61-4260-923f-45da5cb6b5de" />
+
+
+
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
 
 ## OUTPUT
+<img width="995" height="811" alt="Screenshot 2026-12-01 134854" src="https://github.com/user-attachments/assets/a5dee779-906d-4f3c-b267-18faac586f75" />
+
+<img width="1151" height="788" alt="Screenshot 2026-11-30 143552" src="https://github.com/user-attachments/assets/1bb929c8-a206-4304-ae6d-35a8cfe77418" />
+
 
 
 ## RESULT:
